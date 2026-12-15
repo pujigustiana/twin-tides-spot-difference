@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Tides — Spot the Difference</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0c1830; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas#game { display: block; width: 100%; height: auto; cursor: crosshair; }
+  #help { color: #bcd6f2; font: 15px Verdana, sans-serif; text-align: center; padding: 8px 4px 14px; }
+  #help b { color: #ffe9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+<canvas id="game" width="1280" height="800" aria-label="Twin Tides spot the difference game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
